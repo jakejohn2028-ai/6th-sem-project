@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sociallyze | AI Social Media Coach</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark px-4">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#dashboard">
+            <span class="brand-icon">S.</span> Sociallyze
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <li class="nav-item"><a class="nav-link active" href="#dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="#prediction">Prediction</a></li>
+                <li class="nav-item"><a class="nav-link" href="#caption-studio">Caption Studio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#explainability">Explainable AI</a></li>
+                <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+                <li class="nav-item"><span class="profile-avatar">U</span></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-5" id="dashboard">
+
+    <!-- WELCOME -->
+    <section class="welcome-section">
+        <div>
+            <span class="eyebrow">AI-POWERED SOCIAL MEDIA INTELLIGENCE</span>
+            <h1>Make every post <span>count.</span></h1>
+            <p class="welcome-text">
+                Predict performance, understand your content and create captions
+                backed by machine learning insights.
+            </p>
+        </div>
+
+        <div class="status-pill">
+            <span class="status-dot"></span> AI Workspace
+        </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero-card mt-5">
+        <div class="hero-content">
+            <span class="hero-tag">YOUR CREATIVE ADVANTAGE</span>
+            <h2>Turn your next post into your best post.</h2>
+            <p>
+                Combine explainable machine learning and generative AI
+                to make smarter content decisions.
+            </p>
+            <a href="#prediction" class="primary-btn">
+                Analyse your next post <span>→</span>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit-center">✦</div>
+            <div class="floating-chip chip-one">✧ AI Insights</div>
+            <div class="floating-chip chip-two">↗ Smart Growth</div>
+        </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="section-heading mt-5">
+        <div>
+            <span class="eyebrow">OVERVIEW</span>
+            <h3>Your workspace</h3>
+        </div>
+        <span class="section-note">Your tools, one place.</span>
+    </section>
+
+    <section class="row g-4 mt-2">
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon purple">↗</div>
+                <span class="feature-label">MACHINE LEARNING</span>
+                <h4>Reach Prediction</h4>
+                <p>Estimate the potential reach of your next social media post.</p>
+                <a href="#prediction" class="feature-link">Predict reach →</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon blue">✧</div>
+                <span class="feature-label">GENERATIVE AI</span>
+                <h4>Caption Studio</h4>
+                <p>Generate, rewrite and optimize captions using AI.</p>
+                <a href="#caption-studio" class="feature-link">Create captions →</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon pink">◈</div>
+                <span class="feature-label">EXPLAINABLE AI</span>
+                <h4>SHAP Insights</h4>
+                <p>Understand which factors contribute to your reach prediction.</p>
+                <a href="#explainability" class="feature-link">Explore SHAP →</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon green">▥</div>
+                <span class="feature-label">NATURAL LANGUAGE PROCESSING</span>
+                <h4>Caption Analysis</h4>
+                <p>Evaluate readability, sentiment and caption structure.</p>
+                <a href="#caption-analysis" class="feature-link">Analyse caption →</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon orange">◎</div>
+                <span class="feature-label">COMPARATIVE EVALUATION</span>
+                <h4>Caption Comparison</h4>
+                <p>Compare original, standard AI and SHAP-guided captions.</p>
+                <a href="#comparison" class="feature-link">Compare captions →</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="feature-card">
+                <div class="feature-icon violet">◷</div>
+                <span class="feature-label">PERFORMANCE TRACKING</span>
+                <h4>Post History</h4>
+                <p>Track predictions and compare them with actual results.</p>
+                <a href="#analytics" class="feature-link">View analytics →</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- REACH PREDICTION -->
+    <section class="workspace-section mt-5" id="prediction">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">MACHINE LEARNING</span>
+                <h3>Reach Prediction</h3>
+                <p class="section-note">Estimate the potential performance of your next post.</p>
+            </div>
+            <span class="feature-label">ML MODEL</span>
+        </div>
+
+        <div class="workspace-card mt-3">
+
+            <form id="predictionForm">
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Post Name</label>
+                        <input type="text" class="form-control" id="postName"
+                               placeholder="e.g. December product launch"
+                               maxlength="100" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Follower Count</label>
+                        <input type="number" class="form-control" id="followers"
+                               min="1" placeholder="e.g. 10000" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Media Type</label>
+                        <select class="form-select" id="mediaType" required>
+                            <option value="">Select media type</option>
+                            <option value="Image">Image</option>
+                            <option value="Carousel">Carousel</option>
+                            <option value="Video">Video</option>
+                            <option value="Reel">Reel</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Content Category</label>
+                        <select class="form-select" id="contentCategory" required>
+                            <option value="">Select category</option>
+                            <option value="Education">Education</option>
+                            <option value="Entertainment">Entertainment</option>
+                            <option value="Lifestyle">Lifestyle</option>
+                            <option value="Promotional">Promotional</option>
+                            <option value="Personal">Personal</option>
+                            <option value="Technology">Technology</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Posting Hour</label>
+                        <input type="number" class="form-control" id="postHour"
+                               min="0" max="23" placeholder="0–23" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Caption Length (characters)</label>
+                        <input type="number" class="form-control" id="captionLength"
+                               min="1" placeholder="e.g. 150" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Number of Hashtags</label>
+                        <input type="number" class="form-control" id="hashtagsCount"
+                               min="0" placeholder="e.g. 8" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Call to Action</label>
+                        <select class="form-select" id="cta" required>
+                            <option value="">Select option</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Day of Week</label>
+                        <select class="form-select" id="dayOfWeek" required>
+                            <option value="">Select day</option>
+                            <option value="0">Monday</option>
+                            <option value="1">Tuesday</option>
+                            <option value="2">Wednesday</option>
+                            <option value="3">Thursday</option>
+                            <option value="4">Friday</option>
+                            <option value="5">Saturday</option>
+                            <option value="6">Sunday</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn mt-4">Predict Reach →</button>
+            </form>
+
+            <div id="predictionResult" class="result-panel mt-4" hidden>
+                <h4>Prediction Result</h4>
+                <p id="predictedReach"></p>
+                <p id="performanceBucket"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPLAINABLE AI -->
+    <section class="workspace-section mt-5" id="explainability">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EXPLAINABLE ARTIFICIAL INTELLIGENCE</span>
+                <h3>Understand your predictions</h3>
+                <p class="section-note">
+                    Discover the factors influencing predicted reach using SHAP.
+                </p>
+            </div>
+        </div>
+
+        <div class="workspace-card mt-3">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-7">
+                    <h4>Feature Importance</h4>
+                    <p class="section-note">
+                        See how different post characteristics influence model predictions.
+                    </p>
+
+                    <div id="shapEmptyState" class="insight-panel">
+                        <h5>No prediction to explain yet</h5>
+                        <p>
+                            Enter your post details and click Predict Reach.
+                            The feature importance chart will show which factors
+                            increased or decreased your predicted reach.
+                        </p>
+                    </div>
+
+                    <div style="height: 350px;">
+                        <canvas id="shapChart" hidden></canvas>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="insight-panel">
+                        <span class="feature-label">AI EXPLANATION</span>
+                        <h4>Why this prediction?</h4>
+                        <p id="shapExplanation">
+                            Your SHAP explanation will appear here after you generate a prediction.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CAPTION STUDIO -->
+    <section class="workspace-section mt-5" id="caption-studio">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">GENERATIVE AI</span>
+                <h3>Caption Studio</h3>
+                <p class="section-note">Transform your captions with AI-powered optimization.</p>
+            </div>
+        </div>
+
+        <div class="workspace-card mt-3">
+
+            <form id="captionForm">
+                <label class="form-label">Your Original Caption</label>
+
+                <textarea class="form-control" id="originalCaption" rows="5"
+                          placeholder="Write or paste your caption here..." required></textarea>
+
+                <div class="row g-3 mt-2">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Writing Style</label>
+                        <select class="form-select" id="captionStyle">
+                            <option value="Engaging">Engaging</option>
+                            <option value="Professional">Professional</option>
+                            <option value="Motivational">Motivational</option>
+                            <option value="Friendly">Friendly</option>
+                            <option value="Creative">Creative</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Language</label>
+                        <select class="form-select" id="captionLanguage">
+                            <option value="English">English</option>
+                            <option value="Spanish">Spanish</option>
+                            <option value="Chinese">Chinese</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn mt-4">Optimize Caption ✧</button>
+            </form>
+
+            <div id="captionResult" class="result-panel mt-4" hidden>
+                <h4>Optimized Caption</h4>
+                <p id="optimizedCaption"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CAPTION ANALYSIS -->
+    <section class="workspace-section mt-5" id="caption-analysis">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">NATURAL LANGUAGE PROCESSING</span>
+                <h3>Caption Quality Analysis</h3>
+                <p class="section-note">Evaluate the linguistic characteristics of your caption.</p>
+            </div>
+        </div>
+
+        <div class="workspace-card mt-3">
+
+            <button class="primary-btn" id="analyzeCaptionBtn" type="button">
+                Analyse Original Caption →
+            </button>
+
+            <div id="qualityResult" class="result-panel mt-4" hidden>
+                <div class="row g-3">
+
+                    <div class="col-md-4">
+                        <h5>Readability</h5>
+                        <p id="readabilityScore">—</p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Sentiment</h5>
+                        <p id="sentimentScore">—</p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Structure</h5>
+                        <p id="structureScore">—</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CAPTION COMPARISON -->
+    <section class="workspace-section mt-5" id="comparison">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">COMPARATIVE EVALUATION</span>
+                <h3>Caption Comparison</h3>
+                <p class="section-note">Compare different caption optimization approaches.</p>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-2">
+
+            <div class="col-lg-4">
+                <div class="comparison-card">
+                    <span class="feature-label">VERSION 01</span>
+                    <h4>Original Caption</h4>
+                    <p id="compareOriginal">Your original caption will appear here.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="comparison-card">
+                    <span class="feature-label">VERSION 02</span>
+                    <h4>Standard AI</h4>
+                    <p id="compareStandard">Standard AI-generated caption will appear here.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="comparison-card">
+                    <span class="feature-label">VERSION 03</span>
+                    <h4>SHAP-Guided AI</h4>
+                    <p id="compareShap">SHAP-guided caption will appear here.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PERFORMANCE ANALYTICS -->
+    <section class="workspace-section mt-5" id="analytics">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">PERFORMANCE ANALYTICS</span>
+                <h3>Track your results</h3>
+                <p class="section-note">
+                    Compare estimated reach with actual results after publishing.
+                </p>
+            </div>
+        </div>
+
+        <div class="workspace-card mt-3">
+
+            <form id="performanceForm">
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Select Post</label>
+                        <select class="form-select" id="performancePost" required>
+                            <option value="">Loading posts...</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Actual Reach</label>
+                        <input type="number" class="form-control" id="actualReach"
+                               min="0" placeholder="Enter reach from Instagram Insights" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn mt-4">
+                    Save Actual Reach →
+                </button>
+            </form>
+
+            <!-- PERFORMANCE HISTORY -->
+            <div class="table-responsive mt-5">
+                <h4>Post Performance History</h4>
+
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Post</th>
+                            <th>Predicted Reach</th>
+                            <th>Actual Reach</th>
+                            <th>Difference</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="performanceHistory">
+                        <tr>
+                            <td colspan="4" class="text-center">
+                                Loading performance history...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- REACH COMPARISON GRAPH -->
+            <div class="mt-5">
+                <h4>Predicted vs Actual Reach</h4>
+
+                <p class="section-note">
+                    Compare your model's predicted reach with the actual reach
+                    achieved by your posts.
+                </p>
+
+                <div id="reachChartEmptyState" class="insight-panel">
+                    <p>
+                        Your comparison graph will appear here once you have
+                        saved actual reach data for your posts.
+                    </p>
+                </div>
+
+                <div style="height: 350px;">
+                    <canvas id="reachComparisonChart" hidden></canvas>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <span>Sociallyze © 2026</span>
+        <span>Smarter content. Better decisions.</span>
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
